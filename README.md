@@ -125,7 +125,3 @@ beatific-architecture/
   README.md
 ```
 
-## 개발자
-
-- Developer: beatific
-- Email: beatific.cho@gmail.com
