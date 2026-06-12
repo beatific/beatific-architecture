@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local publishing helper. Keep credentials/auth flow outside the shared repo.
+scripts/publish_to_github.sh

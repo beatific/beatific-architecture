@@ -1,0 +1,19 @@
+{
+  "name": "beatific-architecture",
+  "version": "0.1.0+codex.20260610042737",
+  "description": "Beatific architecture methodology workflow for file-based architecture design.",
+  "author": {
+    "name": "beatific",
+    "email": "beatific.cho@gmail.com"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Beatific Architecture",
+    "shortDescription": "Run the Beatific architecture methodology workflow.",
+    "longDescription": "Beatific Architecture guides TOGAF ADM, ADD, C4 Model, Arc42, and lightweight ATAM as a reusable file-based workflow. It creates step inputs, reviews them, and produces Markdown and draw.io architecture deliverables in the current project.",
+    "developerName": "beatific",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use the beatific-architecture skill to run the Beatific architecture methodology in this project."
+  }
+}
